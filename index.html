@@ -183,7 +183,8 @@ section + section { border-top: 1px solid var(--rule); }
 @media (max-width: 880px) { .tool .wrap { grid-template-columns: 1fr; } }
 
 /* Pricing */
-.plans { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; align-items: stretch; }
+.plans { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.25rem; align-items: stretch; }
+.plan .promise { font-weight: 600; line-height: 1.45; }
 .plan { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 0.8rem; padding: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--card); min-width: 0; }
 .plan.featured { border-color: var(--ink); box-shadow: inset 0 4px 0 var(--hi); }
 .plan .price { font-family: var(--display); font-weight: 800; font-size: 2rem; font-variant-numeric: tabular-nums; line-height: 1; }
@@ -191,8 +192,7 @@ section + section { border-top: 1px solid var(--rule); }
 .plan .for { color: var(--muted); font-size: 0.95rem; }
 .plan ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.35rem; font-size: 0.95rem; }
 .plan .btn { justify-self: start; }
-@media (max-width: 1000px) { .plans { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .plans { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .plans { grid-template-columns: 1fr; } }
 .plans-note { margin-top: 1.4rem; font-size: 0.9rem; color: var(--muted); max-width: 48em; }
 
 /* About */
@@ -381,8 +381,8 @@ footer a { color: inherit; }
         <p>I read it before we talk. On the call you get the three most important things to fix, whether or not we work together.</p>
       </div>
       <div class="step">
-        <h3>Pick a package</h3>
-        <p>If it makes sense, choose the piece you need: resume, interviews, or the whole sprint. Fixed price, paid upfront, no retainer.</p>
+        <h3>Join the sprint</h3>
+        <p>If it makes sense, you join the four-week Interview Sprint. One fixed price, paid upfront, no retainer. If not, you still leave with the three fixes.</p>
       </div>
       <div class="step">
         <h3>Work the plan</h3>
@@ -396,7 +396,7 @@ footer a { color: inherit; }
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Pricing</p>
-      <h2>Fixed prices. Start free.</h2>
+      <h2>One price. One promise. Start free.</h2>
     </div>
     <!-- EDIT PRICES HERE. -->
     <div class="plans">
@@ -411,45 +411,22 @@ footer a { color: inherit; }
         </ul>
         <a class="btn ghost" href="#contact" data-book>Book the teardown</a>
       </article>
-      <article class="plan">
-        <span class="eyebrow">Resume &amp; LinkedIn rewrite</span>
-        <p class="price">$350<small>one-off</small></p>
-        <p class="for">For when the resume is the thing in the way.</p>
-        <ul>
-          <li>Full rewrite for your target roles</li>
-          <li>Two rounds of revisions</li>
-          <li>LinkedIn headline and About</li>
-          <li>Clean, parsable template</li>
-        </ul>
-        <a class="btn ghost" href="#contact" data-book>Start with the teardown</a>
-      </article>
-      <article class="plan">
-        <span class="eyebrow">Mock interview</span>
-        <p class="price">$150<small>per session</small></p>
-        <p class="for">For a specific interview on the calendar.</p>
-        <ul>
-          <li>60-minute recorded mock interview</li>
-          <li>Written debrief within 24 hours</li>
-          <li>Story bank for the role</li>
-        </ul>
-        <a class="btn ghost" href="#contact" data-book>Book a session</a>
-      </article>
       <article class="plan featured">
-        <span class="eyebrow">Four-week sprint</span>
-        <p class="price">$1,200<small>4 weeks</small></p>
-        <p class="for">For a full job search, from resume to offer conversations.</p>
+        <span class="eyebrow">Interview Sprint</span>
+        <p class="price">$1,200<small>4 weeks · founding clients $600</small></p>
+        <p class="promise"><mark>Three interviews within eight weeks of starting</mark>, or I keep working with you free until you have them.</p>
         <ul>
-          <li>Everything in the rewrite</li>
+          <li>Resume and LinkedIn rewrite, two rounds of revisions</li>
           <li>Target list and outreach scripts</li>
-          <li>Weekly call plus async feedback</li>
-          <li>Two mock interviews</li>
+          <li>Weekly call, plus feedback between sessions</li>
+          <li>Two recorded mock interviews with written debriefs</li>
           <li>Offer and salary negotiation prep</li>
         </ul>
-        <a class="btn" href="#contact" data-book>Talk it through</a>
+        <a class="btn" href="#contact" data-book>Start with the free teardown</a>
       </article>
     </div>
-    <p class="plans-note"><b>Founding clients:</b> the first ten clients pay half price in return for candid feedback and permission to share anonymised before-and-after results.</p>
-    <p class="plans-note">Paid upfront by invoice after the free teardown. Full refund if you change your mind before our first working session. Nobody can promise you a job, and I don't. <a href="terms.html">Terms</a>.</p>
+    <p class="plans-note"><b>Founding clients:</b> the first ten clients pay $600 instead of $1,200, in return for candid feedback and permission to share anonymised before-and-after results.</p>
+    <p class="plans-note">Paid upfront by invoice after the free teardown. The promise holds as long as you adopt the resume we write, send the targeted applications we agree on, and attend the sessions. Nobody can promise you a job, and I don't. <a href="terms.html">Terms</a>.</p>
   </div>
 </section>
 
@@ -499,11 +476,11 @@ footer a { color: inherit; }
       </details>
       <details>
         <summary>Do you guarantee interviews or a job?</summary>
-        <p class="a">No. Nobody honestly can. What you get is a sharper resume, better targets and real interview practice, and a straight answer about what is holding you back.</p>
+        <p class="a">Interviews, yes. A job, no. The sprint promise is three interviews within eight weeks of starting, or I keep working with you at no charge until you have them. It holds as long as you do the work with me: adopt the resume, send the applications we agree on, show up to the sessions. Nobody can honestly promise an offer, because that decision belongs to the employer.</p>
       </details>
       <details>
         <summary>How do I pay, and can I get a refund?</summary>
-        <p class="a">After the free teardown I send an invoice for the package you pick, paid upfront by card. If you change your mind before our first working session you get a full refund. The details are in the <a href="terms.html">terms</a>.</p>
+        <p class="a">After the free teardown I send an invoice for the sprint, paid upfront by card. If you change your mind before our first working session you get a full refund. After that there are no refunds; the interview promise applies instead. The details are in the <a href="terms.html">terms</a>.</p>
       </details>
       <details>
         <summary>How do we talk?</summary>
