@@ -147,6 +147,13 @@ section + section { border-top: 1px solid var(--rule); }
 .what-changed b { color: var(--ink); font-weight: 600; }
 .example-note { font-size: 0.78rem; color: var(--muted); }
 
+/* Proof */
+.proof-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1.15fr); gap: 1.25rem; align-items: start; }
+.shot { margin: 0; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: #ffffff; /* screenshots are white paper in both themes */ box-shadow: 0 24px 40px -32px rgba(0,0,0,0.35); min-width: 0; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { font-size: 0.86rem; color: var(--muted); padding: 0.75rem 1rem; border-top: 1px solid var(--rule); background: var(--card); }
+@media (max-width: 880px) { .proof-grid { grid-template-columns: 1fr; } }
+
 /* Services */
 .services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .service { display: grid; gap: 0.7rem; padding: 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--card); align-content: start; min-width: 0; }
@@ -290,6 +297,26 @@ footer a { color: inherit; }
       </div>
       <p class="example-note">Composite examples from real rewrites, details changed.</p>
     </aside>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Proof</p>
+      <h2>Recent offers landed with this playbook.</h2>
+      <p class="lede">Nine offer letters for data and analytics roles across pharma, consulting and software. Senders and names are redacted. The companies are real.</p>
+    </div>
+    <div class="proof-grid">
+      <figure class="shot">
+        <img src="images/offers.png" width="1400" height="973" loading="lazy" alt="Email inbox showing nine offer letters, from AstraZeneca, GSK, Tiger Analytics, Medexus Pharma, Genpact, Unicon Pharma, XponentL Data, Q and USRS, with sender names redacted.">
+        <figcaption>Offer letters as they arrived. One search, one resume, the same targeting method taught here.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="images/interviews.png" width="824" height="430" loading="lazy" alt="Calendar day showing three interviews booked: 10:30am, 1pm and 3pm.">
+        <figcaption>What a good week looks like: three interviews in one day, booked from targeted applications rather than volume.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
