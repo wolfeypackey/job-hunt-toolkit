@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy · Job Hunt Toolkit</title>
+<meta name="description" content="Privacy policy for the LinkedIn Easy Apply extension by Job Hunt Toolkit. The extension runs entirely in your browser and sends no data anywhere.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1b18'/%3E%3Crect x='6' y='17' width='20' height='8' fill='%23ffe14d'/%3E%3Crect x='6' y='8' width='14' height='3' fill='%23faf9f6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --paper: #faf9f6; --ink: #1c1b18; --muted: #625e55; --rule: #e2dfd6; --card-2: #f1efe8; --hi: #ffe14d;
+  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --paper: #15161a; --ink: #ecebe6; --muted: #a6a298; --rule: #2b2d35; --card-2: #23262e; --hi: #e2bb2e; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --paper: #15161a; --ink: #ecebe6; --muted: #a6a298; --rule: #2b2d35; --card-2: #23262e; --hi: #e2bb2e; color-scheme: dark; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 44em; margin: 0 auto; padding-block: 2.5rem 5rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--hi); text-decoration-thickness: 3px; }
+.wordmark { font-family: var(--display); font-weight: 800; font-size: 1.1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 3rem; }
+.wordmark i { display: inline-block; width: 1.1em; height: 0.55em; background: var(--hi); border-radius: 2px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.05; margin: 0 0 0.5rem; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.35rem; margin: 2.2rem 0 0.6rem; }
+p, li { margin: 0 0 0.9rem; }
+ul { padding-left: 1.2rem; }
+.meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 2rem; }
+.summary { background: var(--card-2); border-left: 4px solid var(--hi); padding: 1rem 1.2rem; border-radius: 6px; margin: 1.5rem 0 2rem; }
+.summary p:last-child { margin-bottom: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; margin: 0.5rem 0 1rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--rule); }
+th { font-weight: 600; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.table-wrap { overflow-x: auto; }
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.9em; background: var(--card-2); padding: 0.05em 0.35em; border-radius: 4px; }
+footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="wordmark" href="./"><i aria-hidden="true"></i>Job Hunt Toolkit</a>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">For the <strong>Easy Apply Assistant for LinkedIn</strong> browser extension. Effective 4 December 2025.</p>
+
+  <div class="summary">
+    <p><strong>The short version:</strong> the extension runs entirely inside your own browser. It does not send any data to us or to anyone else. It has no server, no account system, and no analytics. Everything you enter is stored locally on your computer by Chrome and can be deleted by removing the extension.</p>
+  </div>
+
+  <h2>What the extension does</h2>
+  <p>The extension helps you apply to jobs on LinkedIn that use the "Easy Apply" form. You enter your details and your preferred answers to common application questions once. When you start it on a LinkedIn job search page, it fills those forms in using the answers you saved and, if you choose, submits them.</p>
+
+  <h2>Information the extension stores</h2>
+  <p>The following is stored only on your device, using Chrome's built-in extension storage (<code>chrome.storage.local</code>):</p>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Data</th><th>Why it is stored</th></tr>
+    <tr><td>Name, phone number, city and state, salary range, years of experience</td><td>To fill the corresponding fields on application forms.</td></tr>
+    <tr><td>Job keywords, locations, title blacklist, maximum applications per run</td><td>To decide which jobs to open and when to stop.</td></tr>
+    <tr><td>Resume and cover letter files you upload</td><td>To attach them to applications that ask for them. They are kept as files inside the extension's local storage.</td></tr>
+    <tr><td>Your answers to common application questions</td><td>To answer the same questions automatically next time.</td></tr>
+    <tr><td>Questions the extension could not answer</td><td>So you can supply an answer later.</td></tr>
+    <tr><td>IDs of jobs already applied to, and run statistics (applied, skipped, errors)</td><td>To avoid applying twice and to show progress in the popup.</td></tr>
+  </table>
+  </div>
+
+  <h2>Information the extension does not collect</h2>
+  <ul>
+    <li>It does not transmit any of the data above, or anything else, off your device. The extension makes no network requests of its own.</li>
+    <li>It does not store or see your LinkedIn password. It works inside the LinkedIn session you are already signed in to.</li>
+    <li>It does not use cookies, tracking, analytics, or advertising identifiers.</li>
+    <li>It does not read pages on any website other than <code>www.linkedin.com</code>.</li>
+  </ul>
+
+  <h2>Permissions and why they are needed</h2>
+  <div class="table-wrap">
+  <table>
+    <tr><th>Permission</th><th>Used for</th></tr>
+    <tr><td><code>storage</code></td><td>Saving your settings, answers and documents locally.</td></tr>
+    <tr><td><code>tabs</code></td><td>Finding your open LinkedIn tab so the popup can start and stop the assistant there.</td></tr>
+    <tr><td><code>scripting</code></td><td>Loading the assistant into a LinkedIn tab that was already open before the extension was installed or updated.</td></tr>
+    <tr><td>Access to <code>https://www.linkedin.com/*</code></td><td>Reading job listings and filling Easy Apply forms. The extension does nothing on any other site.</td></tr>
+  </table>
+  </div>
+
+  <h2>How to delete your data</h2>
+  <p>Remove the extension from <code>chrome://extensions</code>. Chrome deletes all of its local storage when you do. You can also clear individual settings from the extension's Config and Answers tabs.</p>
+
+  <h2>Third parties</h2>
+  <p>LinkedIn receives the applications you submit, exactly as it would if you had filled the forms by hand. LinkedIn's own privacy policy governs that data. We do not share any data with LinkedIn or anyone else, because we never receive it.</p>
+
+  <h2>Children</h2>
+  <p>The extension is intended for adults seeking employment and is not directed at children under 16.</p>
+
+  <h2>Changes</h2>
+  <p>If the extension's data handling ever changes, this page and the extension's store listing will be updated before the change ships, and the effective date above will change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <strong>applybotai@gmail.com</strong>.</p>
+
+  <footer>
+    <p>The extension is open source. You can read exactly what it does at <a href="https://github.com/wolfeypackey/LinkedIn-Easy-Apply-Bot" target="_blank" rel="noopener">github.com/wolfeypackey/LinkedIn-Easy-Apply-Bot</a>. Not affiliated with or endorsed by LinkedIn.</p>
+  </footer>
+</div>
+</body>
+</html>
