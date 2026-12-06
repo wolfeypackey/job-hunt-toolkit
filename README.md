@@ -22,7 +22,7 @@ Hosted on GitHub Pages from the `main` branch.
 - **Prices:** the `#pricing` section of `index.html`, marked
   `EDIT PRICES HERE`. The founding price also appears in the
   "Founding clients" box in `#proof`.
-- **Email address:** search for `applybotai@gmail.com` in `index.html`.
+- **Email address:** search for `bradgetsjobs@gmail.com` in `index.html`.
 - **Client results:** uncomment the `CLIENT RESULTS` block in `#proof`
   once founding clients finish. Real results only, with permission.
 - **Analytics:** paste your snippet where `ANALYTICS SNIPPET GOES HERE`
